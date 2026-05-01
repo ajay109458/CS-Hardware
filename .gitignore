@@ -1,0 +1,85 @@
+# Build Artifacts
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.out
+*.class
+*.pyc
+*.pyo
+__pycache__/
+*.so.*
+*.o.d
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+*.vscode-settings
+
+# Build Directories
+build/
+dist/
+target/
+bin/
+.gradle/
+*.egg-info/
+
+# Python
+.env
+.venv
+env/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Generated Files
+*.pdf
+*.txt (generated)
+sim_output/
+*.log
+*.tmp
+
+# CUDA
+*.cubin
+*.ptx
+*.cpp_processed
+
+# Profiling Output
+perf.data
+perf.data.old
+cachegrind.out.*
+callgrind.out.*
+massif.out.*
+
+# Temporary Files
+*.bak
+*.backup
+.swp
+*~
+.~*
+
+# OS Specific
+.DS_Store
+Thumbs.db
+*.lnk
+
+# Documentation
+site/
+
+# Compiled Notebooks
+.ipynb_checkpoints/
+*.ipynb_checksum
+
+# Never commit
+*.credentials
+*.secret
+*.key
+.env.local
+
